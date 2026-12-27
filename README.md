@@ -76,11 +76,3 @@ npx eas build --platform android --profile production
 ## Pruebas automatizadas
 
 Las pruebas unitarias usan `node:test` y se ejecutan con `npm test`. La validación de release también comprueba que cada referencia de audio del vocabulario exista en el catálogo de recursos estáticos.
-## Participación de Claudia Espíndola López — DevOps y QA
-
-Colaboración en el trabajo de integración y calidad del proyecto, con actividades relacionadas con:
-
-- Revisión de flujos de integración continua y validaciones automatizadas.
-- Apoyo en la verificación de TypeScript, lint, pruebas y validaciones de compilación.
-- Revisión de la configuración del proyecto y de los criterios de calidad antes de integrar cambios.
-- Documentación técnica y seguimiento de incidencias mediante Git.
